@@ -1,0 +1,6 @@
+@SupportPlatform.API_HostAddress = http://localhost:5196
+
+GET {{SupportPlatform.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
